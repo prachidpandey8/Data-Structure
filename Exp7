@@ -1,0 +1,59 @@
+#include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int rollNo[5];
+7 int searchRoll;
+8
+9 cout << "Enter Roll Numbers of 5 students:\n";
+10
+11 for (int i = 0; i < 5; i++)
+12 {
+13 cin >> rollNo[i];
+14 }
+15
+16 cout << "\nEnter Roll Number to search: ";
+17 cin >> searchRoll;
+18
+19 bool found = false;
+20
+21 for (int i = 0; i < 5; i++)
+22 {
+23 if (rollNo[i] == searchRoll)
+24 {
+25 found = true;
+26 }
+27 }
+28
+29 if (found)
+30 {
+31 cout << "Student Found!";
+32 }
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 1 of 2 33 else
+34 {
+35 cout << "Student Not Found!";
+36 }
+37
+38 return 0;
+39 }
+Output 1 (Roll Number present)
+TERMINAL
+Enter Roll Numbers of 5 students:
+48
+49
+50
+51
+52
+Enter Roll Number to search: 50
+Student Found!
+Output 2 (Roll Number absent)
+TERMINAL
+Enter Roll Numbers of 5 students:
+48
+49
+50
+51
+52
+Enter Roll Number to search: 70
+Student Not Found!
