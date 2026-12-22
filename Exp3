@@ -1,0 +1,49 @@
+#include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int id1, id2, id3;
+7 string title1, title2, title3;
+8
+9 cout << "Enter Book 1 ID: ";
+10 cin >> id1;
+11 cout << "Enter Book 1 Title: ";
+12 cin >> title1;
+13
+14 cout << "Enter Book 2 ID: ";
+15 cin >> id2;
+16 cout << "Enter Book 2 Title: ";
+17 cin >> title2;
+18
+19 cout << "Enter Book 3 ID: ";
+20 cin >> id3;
+21 cout << "Enter Book 3 Title: ";
+22 cin >> title3;
+23
+24 cout << "\n===== LIBRARY BOOKS =====";
+25 cout << "\nBook ID: " << id1;
+26 cout << "\nBook Title: " << title1;
+27 cout << "\n\nBook ID: " << id2;
+28 cout << "\nBook Title: " << title2;
+29 cout << "\n\nBook ID: " << id3;
+30 cout << "\nBook Title: " << title3;
+31
+32 return 0;
+33 }
+PROBLEMS OUTPUT DEBUG CONSOLE TERMINAL
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 1 of 2 PS D:\CPP> g++ main.cpp -o main
+PS D:\CPP> .\main.exe
+Enter Book 1 ID: 101
+Enter Book 1 Title: Physics
+Enter Book 2 ID: 102
+Enter Book 2 Title: Chemistry
+Enter Book 3 ID: 103
+Enter Book 3 Title: Maths
+===== LIBRARY BOOKS =====
+Book ID: 101
+Book Title: Physics
+Book ID: 102
+Book Title: Chemistry
+Book ID: 103
+Book Title: Maths
