@@ -1,0 +1,37 @@
+#include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int rollNo[5];
+7
+8 cout << "Enter Roll Numbers of 5 students:\n";
+9
+10 for (int i = 0; i < 5; i++)
+11 {
+12 cin >> rollNo[i];
+13 }
+14
+15 cout << "\nStudent Roll Numbers:\n";
+16
+17 for (int i = 0; i < 5; i++)
+18 {
+19 cout << rollNo[i] << endl;
+20 }
+21
+22 return 0;
+23 }
+Output
+TERMINAL
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 1 of 2 Enter Roll Numbers of 5 students:
+48
+49
+50
+51
+52
+Student Roll Numbers:
+48
+49
+50
+51
+52
