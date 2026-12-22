@@ -1,0 +1,43 @@
+using namespace std;
+3
+4 int main()
+5 {
+6 int book[5];
+7 cout << "Enter 5 Book IDs:\n";
+8 for (int i = 0; i < 5; i++)
+9 {
+10 cin >> book[i];
+11 }
+12
+13 // Sorting
+14 for (int i = 0; i < 4; i++)
+15 {
+16 for (int j = 0; j < 4 - i; j++)
+17 {
+18 if (book[j] > book[j + 1])
+19 {
+20 int temp = book[j];
+21 book[j] = book[j + 1];
+22 book[j + 1] = temp;
+23 }
+24 }
+25 }
+26
+27 cout << "\nBooks after sorting:\n";
+28 for (int i = 0; i < 5; i++)
+29 {
+30 cout << book[i] << " ";
+31 }
+32 return 0;
+33 }
+PROBLEMS OUTPUT DEBUG CONSOLE TERMINAL
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 1 of 2 PS D:\CPP> g++ main.cpp -o main
+PS D:\CPP> .\main.exe
+Enter 5 Book IDs:
+64
+25
+12
+22
+11
+Books after sorting:
+11 12 22 25 64
