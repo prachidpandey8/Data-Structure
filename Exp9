@@ -1,0 +1,77 @@
+#include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int rollNo[10];
+7 int marks[10];
+8 int n = 0;
+9 int choice;
+10 int searchRoll;
+11
+12 do
+13 {
+14 cout << "\n\n===== STUDENT MANAGEMENT SYSTEM =====";
+15 cout << "\n1. Add Student";
+16 cout << "\n2. Display Students";
+17 cout << "\n3. Search Student";
+18 cout << "\n4. Exit";
+19 cout << "\nEnter your choice: ";
+20 cin >> choice;
+21
+22 // Add Student
+23 if (choice == 1)
+24 {
+25 cout << "\nEnter Roll Number: ";
+26 cin >> rollNo[n];
+27 cout << "Enter Marks: ";
+28 cin >> marks[n];
+29 n++;
+30 cout << "Student Added!";
+31 }
+32 // Display Students
+33 else if (choice == 2)
+34 {
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 1 of 4 35 cout << "\n===== STUDENT RECORDS =====\n";
+36 for (int i = 0; i < n; i++)
+37 {
+38 cout << "Roll Number: " << rollNo[i];
+39 cout << " Marks: " << marks[i] << endl;
+40 }
+41 }
+42 // Search Student
+43 else if (choice == 3)
+44 {
+45 cout << "\nEnter Roll Number to search: ";
+46 cin >> searchRoll;
+47 bool found = false;
+48 for (int i = 0; i < n; i++)
+49 {
+50 if (rollNo[i] == searchRoll)
+51 {
+52 cout << "\nStudent Found!";
+53 cout << "\nRoll Number: " << rollNo[i];
+54 cout << "\nMarks: " << marks[i];
+55 found = true;
+56 }
+57 }
+58 if (!found)
+59 {
+60 cout << "\nStudent Not Found!";
+61 }
+62 }
+63 // Exit
+64 else if (choice == 4)
+65 {
+66 cout << "\nThank you!";
+67 }
+68 else
+69 {
+70 cout << "\nInvalid Choice!";
+71 }
+72 } while (choice != 4);
+73
+74 return 0;
+75 }
+Prachi Pandey | Roll No: 50 | Div: 4 | Batch: 2 Page 2 of 4 Output
+TERMINAL
